@@ -98,7 +98,7 @@ download_zsh_extensions(){
 }
 
 symlink_zshrc() {
-    BASEDIR="$( cd -- "$(dirname "$0")" >/dev/null 2>&1 ; pwd -P )"
+    BASEDIR="$( cd -- "$(dirname "$0")" >/dev/null 2>&1 ; pwd -P )/dotfiles"
 
     echo ""
     echo ""
