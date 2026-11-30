@@ -1,0 +1,19 @@
+#!/bin/sh
+
+## mkcd - mkdir then cd
+
+mkcd() {
+    if [ $# -eq 0 ]; then
+        echo "Error: No directory name provided."
+        return 1
+    else
+        if [ $# -gt 1 ]; then
+            echo "Error: Only one directory name can be provided."
+            return 1
+        fi
+    fi
+
+    mkdir -p -- "$1" &&
+    cd -- "$1"
+}
+
