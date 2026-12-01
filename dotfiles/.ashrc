@@ -12,6 +12,13 @@ alias ls='ls -p --color=auto'
 alias la='ls -pla'
 alias ll='ls -plah'
 
+## Git aliases
+
+alias gss='git status'
+alias gc='git commit'
+alias gcm='git commit -m'
+alias ga='git add'
+
 # =========================================================================== #
 # FUNCTIONS                                                                   #
 # =========================================================================== #
